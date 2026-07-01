@@ -1,0 +1,76 @@
+- !<ObjectPrefab/b3e9d01b-6a5f-4f19-85aa-878b92bf0d14>
+  PackagePath: ""
+  objects:
+    - !<own> 804804ad-15ae-4885-a588-8df63d59ebcb
+  LazyLoading: false
+  RetainAssets: true
+- !<ScreenTransform/092e6656-1137-48b8-9300-b42c6024e499>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: -0.223930
+    bottom: 0.459803
+    right: 0.386271
+    top: 0.552713
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+- !<Image/2ce6eea9-87b1-4183-976b-d4a4939816c7>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fit
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a729abf8-f543-4408-9df2-8538234f0d59
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<SceneObject/804804ad-15ae-4885-a588-8df63d59ebcb>
+  PrefabRemaps:
+    - 092e6656-1137-48b8-9300-b42c6024e499: 092e6656-1137-48b8-6cff-4bd39fdb1b66
+    - 2ce6eea9-87b1-4183-976b-d4a4939816c7: 2ce6eea9-87b1-4183-6894-2b5b6c67e938
+    - 804804ad-15ae-4885-a588-8df63d59ebcb: 804804ad-15ae-4885-5a77-7209c2a61434
+  Name: platform
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 092e6656-1137-48b8-9300-b42c6024e499
+    - !<own> 2ce6eea9-87b1-4183-976b-d4a4939816c7

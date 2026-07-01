@@ -1,0 +1,106 @@
+- !<AssetImportMetadata/5b0a547d-50c9-4394-80d7-cb621d4dee46>
+  ImportedAssetIds:
+    ObjectPrefab: !<reference> 2eed9ffa-27fd-4b5f-bbba-a8f2796f2469
+  ImporterName: ObjectPrefabImporter
+  PrimaryAsset: !<reference> 2eed9ffa-27fd-4b5f-bbba-a8f2796f2469
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    ObjectPrefab: !<own> 1df4b77d-c279-4407-9010-4cd0059ec268
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ObjectPrefabAssetData/1df4b77d-c279-4407-9010-4cd0059ec268>
+  Prototype: !<ObjectOwner/54e0a240-cddf-4198-8f69-766f4dab840d>
+    PackagePath: ""
+    objects:
+      - !<own> b877a462-4d71-4fc3-72c2-ed0a733b48ed
+- !<Image/62380654-491f-4d5c-7c1d-3fa404933d99>
+  PrefabRemaps:
+    []
+  Name: Image
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Fill
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 29828d25-fd6c-4ef5-bdef-7e21a1a4c4e2
+  FlipX: false
+  FlipY: false
+  RotationAngle: 0
+  Pivot: {x: 0.000000, y: 0.000000}
+  ExtentsTarget: !<reference> 00000000-0000-0000-0000-000000000000
+- !<ScreenTransform/93e64f22-f177-48d4-6f57-6f8ace4aefcd>
+  PrefabRemaps:
+    []
+  Name: Screen Transform
+  Enabled: true
+  IsAdvanced: false
+  Constraints:
+    pinToLeft: false
+    pinToTop: false
+    pinToRight: false
+    pinToBottom: false
+    fixedWidth: false
+    fixedHeight: false
+    deactivatedFixedSprite: false
+    deactivatedFixedPivot: false
+  Pivot: {x: 0.000000, y: 0.000000}
+  Transform:
+    position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    hasSegmentScaleCompensation: false
+  RawMode: true
+  ForceBasic: true
+  Anchor:
+    left: -0.368652
+    bottom: 0.163205
+    right: 0.297904
+    top: 0.237582
+  Offset:
+    left: 0.000000
+    bottom: 0.000000
+    right: 0.000000
+    top: 0.000000
+- !<SceneObject/b877a462-4d71-4fc3-72c2-ed0a733b48ed>
+  PrefabRemaps:
+    []
+  Name: platform
+  Enabled: true
+  Layers: 1048576
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 93e64f22-f177-48d4-6f57-6f8ace4aefcd
+    - !<own> 62380654-491f-4d5c-7c1d-3fa404933d99
+    - !<own> ceeb0f80-be4d-4180-9b68-f5cd76eef12c
+- !<ScriptComponent/ceeb0f80-be4d-4180-9b68-f5cd76eef12c>
+  PrefabRemaps:
+    []
+  Name: MovingPlatform
+  Enabled: true
+  ScriptAsset: !<reference> 1eb27fb1-e14e-4e89-8277-c1a93d519a78
+  ScriptInputsDefault:
+    {}
+  ScriptTypesDefault:
+    {}
+  ScriptInputs:
+    "":
+      {}
+  ScriptTypes:
+    "":
+      {}

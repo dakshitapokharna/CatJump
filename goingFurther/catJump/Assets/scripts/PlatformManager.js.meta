@@ -1,0 +1,46 @@
+- !<AssetImportMetadata/bd29c586-5e6a-47c2-aa59-76b62fd8f9d2>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> 3c385742-9854-4c20-a634-6cfa8d1d594e
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> 3c385742-9854-4c20-a634-6cfa8d1d594e
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 6ff5861c-d68f-4d1d-90d0-5ebcc947b44b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/6ff5861c-d68f-4d1d-90d0-5ebcc947b44b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 997f1ec0-01ec-4f4e-8b3e-2e0464c2966b
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    breakablePrefab: false
+    parentObject: false
+    platformPrefab: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - platformPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      breakablePrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      parentObject: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

@@ -1,0 +1,54 @@
+- !<AssetImportMetadata/ffa030c8-3dc3-47fd-85b4-559db06dbcfc>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> d74383f6-72ef-4082-8623-06b524b00a87
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> d74383f6-72ef-4082-8623-06b524b00a87
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> fe705c34-ca01-4ad4-a093-23f3eebb7654
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/fe705c34-ca01-4ad4-a093-23f3eebb7654>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: 69823ab2-ddae-4dce-a7e6-8b5374949049
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    finalScoreText: false
+    floorTransform: false
+    gameOverScreen: false
+    leaderboardRef: false
+    platformHandler: false
+    playerTransform: false
+    scoreText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - playerTransform: !<reference.ScreenTransform> 00000000-0000-0000-0000-000000000000
+      floorTransform: !<reference.ScreenTransform> 00000000-0000-0000-0000-000000000000
+      platformHandler: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      scoreText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      gameOverScreen: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      finalScoreText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      leaderboardRef: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}

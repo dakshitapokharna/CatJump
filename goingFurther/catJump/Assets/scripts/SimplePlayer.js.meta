@@ -1,0 +1,58 @@
+- !<AssetImportMetadata/10e72561-e3d2-42ee-a6b8-cc0b43a206ef>
+  ImportedAssetIds:
+    JavaScriptAsset: !<reference> c03b7379-7acd-4b71-a8bf-349557529860
+  ImporterName: JavaScriptAssetImporter
+  PrimaryAsset: !<reference> c03b7379-7acd-4b71-a8bf-349557529860
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    JavaScriptAsset: !<own> 5cc907b1-12b5-4a6b-bc32-780daa7bc722
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<ScriptAssetData/5cc907b1-12b5-4a6b-bc32-780daa7bc722>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: fff86ab6-c944-4cad-9628-e6341990bf2e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    backgroundParent: false
+    backgroundPrefab: false
+    finalScoreText: false
+    floorTransform: false
+    gameOverScreen: false
+    heightText: false
+    leaderboardRef: false
+    playerTransform: false
+    scoreText: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - playerTransform: !<reference.ScreenTransform> 00000000-0000-0000-0000-000000000000
+      backgroundPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      backgroundParent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      heightText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      floorTransform: !<reference.ScreenTransform> 00000000-0000-0000-0000-000000000000
+      leaderboardRef: !<reference.ScriptComponent> 00000000-0000-0000-0000-000000000000
+      scoreText: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      finalScoreText: !<reference.Text> 00000000-0000-0000-0000-000000000000
+      gameOverScreen: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
